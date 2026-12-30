@@ -1,4 +1,4 @@
-<img src="banner.png" alt="ネットワーク図" width="100%" height="150">
+<img src="iris.png" alt="アイリス" width="100%">
 
 <h1 align="center">Machine Learning with Python</h1>
 <p align="center">情報工学専攻の社会人学生が、1から学ぶ機械学習の記録</p>
