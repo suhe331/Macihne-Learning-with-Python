@@ -12,7 +12,7 @@
 ## 📘 テキスト
 **[Pythonではじめる機械学習](https://www.oreilly.co.jp/books/9784873117980/)**
 Andreas C. Müller, Sarah Guido 著／中田秀基 訳（オライリー・ジャパン）
-<img src="textbook_cover.jpg" alt="テキストの表紙" width="200">
+<img src="textbook_cover.jpeg" alt="テキストの表紙" width="200">
 
 ## 📈 学習の進捗
 | 章 | テーマ | 状態 |
