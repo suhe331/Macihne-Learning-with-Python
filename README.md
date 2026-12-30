@@ -1,4 +1,50 @@
 <h1 align="center">Machine Learning with Python</h1>
+<p align="center">A record of learning machine learning from scratch, by a working adult majoring in information engineering</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white">
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white">
+</p>
+
+---
+
+## Textbook
+**[Introduction to Machine Learning with Python](https://www.oreilly.co.jp/books/9784873117980/)**
+by Andreas C. Müller and Sarah Guido (Japanese edition translated by Hideki Nakata, O'Reilly Japan)
+
+<img src="textbook_cover.jpeg" alt="Textbook cover" width="200">
+
+## Overview
+Machine learning is a technique for extracting knowledge from data. It lies at the intersection of statistics, artificial intelligence, and computer science, and is used in many everyday web services and devices.
+
+Instead of a person writing each rule as an if statement, an algorithm learns patterns from large amounts of data and makes predictions. The data is organized as a table in which each row is a data point (a single example) and each column is a feature (a property).
+
+The basic workflow is as follows:
+
+1. Preprocessing: prepare the data (e.g., `StandardScaler`)
+2. Dimensionality reduction: compress features if needed (e.g., `PCA`)
+3. Learning: perform classification, regression, or clustering, depending on the goal
+4. Model selection: evaluate and choose good settings (e.g., `GridSearchCV`)
+
+<img src="iris.png" alt="Iris" width="100%">
+
+## Learning Goals
+Machine learning is one of the core technologies behind today's AI. My goal is to become a specialist in educational and psychological statistics, building on machine learning and Bayesian statistics. To get there, I am studying the fundamentals, including data representation and feature engineering, model evaluation and improvement, and text data processing.
+
+## Progress
+| Chapter | Topic | Status |
+|:-:|---|:-:|
+| 1 | [Introduction](chapter1_intro.ipynb) | In progress |
+| 2 | Supervised Learning | Not started |
+| 3 | Unsupervised Learning and Preprocessing | Not started |
+| 4 | Representing Data and Engineering Features | Not started |
+| 5 | Model Evaluation and Improvement | Not started |
+| 6 | Algorithm Chains and Pipelines | Not started |
+| 7 | Working with Text Data | Not started |
+| 8 | Wrapping Up | Not started |
+
+<h1 align="center">Machine Learning with Python</h1>
 <p align="center">情報工学専攻の社会人学生が、1から学ぶ機械学習の記録</p>
 
 <p align="center">
@@ -28,6 +74,7 @@ Andreas C. Müller, Sarah Guido 著／中田秀基 訳（オライリー・ジ�
 4. モデル選択：評価して良い設定を選ぶ（`GridSearchCV` など）
 
 <img src="iris.png" alt="アイリス" width="100%">
+
 ## 学習目標
 機械学習は、現在のAI技術を支える基本技術の一つです。将来は機械学習やベイズ統計を土台にした教育心理統計の専門家を目指しています。そのために、データ表現と特徴量エンジニアリング、モデルの評価と改良、テキストデータの処理などの基礎を学びます。
 
