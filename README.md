@@ -11,8 +11,8 @@
 ## Progress
 | Chapter | Topic | Status |
 |:-:|---|:-:|
-| 1 | [Required libraries and tools](cp1.4_Required libraries and tools.ipynb) | In progress |
-|1.7| [Read data(cp1.7.1_Read data.ipynb)｜ In progress]
+| 1 | Required libraries and tools(cp1.4_Required libraries and tools.ipynb) | In progress |
+|1.7| Read data(cp1.7.1_Read data.ipynb)｜ In progress
 | 2 | Supervised Learning | Not started |
 | 3 | Unsupervised Learning and Preprocessing | Not started |
 | 4 | Representing Data and Engineering Features | Not started |
@@ -50,8 +50,8 @@ by Andreas C. Müller and Sarah Guido (Japanese edition translated by Hideki Nak
 ## Progress
 | Chapter | Topic | Status |
 |:-:|---|:-:|
-| 1 | [Required libraries and tools](cp1.4_Required libraries and tools.ipynb) | In progress |
-|1.7| [Read data(cp1.7.1_Read data.ipynb)｜ In progress]
+| 1 | Required libraries and tools](cp1.4_Required libraries and tools.ipynb) | In progress |
+|1.7| Read data(cp1.7.1_Read data.ipynb)｜ In progress |
 | 2 | Supervised Learning | Not started |
 | 3 | Unsupervised Learning and Preprocessing | Not started |
 | 4 | Representing Data and Engineering Features | Not started |
@@ -74,8 +74,8 @@ __________________________________________
 ## 学習の進捗
 | 章 | テーマ | 状態 |
 |:-:|---|:-:|
-| 1 | [必要なライブラリとツール](cp1.4_Required libraries and tools.ipynb) | 学習中 |
-|1.7| [データを読む(cp1.7.1_Read data.ipynb)｜学習中]
+| 1 | 必要なライブラリとツール](cp1.4_Required libraries and tools.ipynb) | 学習中 |
+|1.7| データを読む(cp1.7.1_Read data.ipynb)｜学習中 |
 | 2 | 教師あり学習 | 未着手 |
 | 3 | 教師なし学習と前処理 | 未着手 |
 | 4 | データの表現と特徴量エンジニアリング | 未着手 |
@@ -114,8 +114,8 @@ Andreas C. Müller, Sarah Guido 著／中田秀基 訳（オライリー・ジ�
 ## 学習の進捗
 | 章 | テーマ | 状態 |
 |:-:|---|:-:|
-| 1 | [必要なライブラリとツール](cp1.4_Required libraries and tools.ipynb) | 学習中 |
-|1.7| [データを読む(cp1.7.1_Read data.ipynb)｜学習中]
+| 1 | 必要なライブラリとツール](cp1.4_Required libraries and tools.ipynb) | 学習中 |
+|1.7| データを読む(cp1.7.1_Read data.ipynb)｜学習中 |
 | 2 | 教師あり学習 | 未着手 |
 | 3 | 教師なし学習と前処理 | 未着手 |
 | 4 | データの表現と特徴量エンジニアリング | 未着手 |
