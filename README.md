@@ -21,7 +21,7 @@ The basic workflow is as follows:
 3. Learning: perform classification, regression, or clustering, depending on the goal
 4. Model selection: evaluate and choose good settings (e.g., `GridSearchCV`)
 
-<img src="iris.png" alt="Iris" width="100%">
+<img src="asset/iris.png" alt="Iris" width="100%">
 
 ## Learning Goals
 Machine learning is one of the core technologies behind today's AI. My goal is to become a specialist in educational and psychological statistics, building on machine learning and Bayesian statistics. To get there, I am studying the fundamentals, including data representation and feature engineering, model evaluation and improvement, and text data processing.
@@ -31,7 +31,7 @@ Machine learning is one of the core technologies behind today's AI. My goal is t
 **[Introduction to Machine Learning with Python](https://www.oreilly.co.jp/books/9784873117980/)**
 by Andreas C. Müller and Sarah Guido (Japanese edition translated by Hideki Nakata, O'Reilly Japan)
 
-<img src="textbook_cover.jpeg" alt="Textbook cover" width="200">
+<img src="asset/textbook_cover.jpeg" alt="Textbook cover" width="200">
 
 ## Progress
 | Chapter | Topic | Status |
@@ -69,7 +69,7 @@ __________________________________________
 3. 学習：目的に応じて分類・回帰・クラスタリングを行う
 4. モデル選択：評価して良い設定を選ぶ（`GridSearchCV` など）
 
-<img src="iris.png" alt="アイリス" width="100%">
+<img src="asset/iris.png" alt="アイリス" width="100%">
 
 ## 学習目標
 機械学習は、現在のAI技術を支える基本技術の一つです。将来は機械学習やベイズ統計を土台にした教育心理統計の専門家を目指しています。そのために、データ表現と特徴量エンジニアリング、モデルの評価と改良、テキストデータの処理などの基礎を学びます。
@@ -79,7 +79,7 @@ __________________________________________
 **[Pythonではじめる機械学習](https://www.oreilly.co.jp/books/9784873117980/)**
 Andreas C. Müller, Sarah Guido 著／中田秀基 訳（オライリー・ジャパン）
 
-<img src="textbook_cover.jpeg" alt="テキストの表紙" width="200">
+<img src="asset/textbook_cover.jpeg" alt="テキストの表紙" width="200">
 
 
 ## 学習の進捗
