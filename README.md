@@ -9,12 +9,6 @@
 
 ---
 
-## Textbook
-**[Introduction to Machine Learning with Python](https://www.oreilly.co.jp/books/9784873117980/)**
-by Andreas C. Müller and Sarah Guido (Japanese edition translated by Hideki Nakata, O'Reilly Japan)
-
-<img src="textbook_cover.jpeg" alt="Textbook cover" width="200">
-
 ## Overview
 Machine learning is a technique for extracting knowledge from data. It lies at the intersection of statistics, artificial intelligence, and computer science, and is used in many everyday web services and devices.
 
@@ -31,6 +25,13 @@ The basic workflow is as follows:
 
 ## Learning Goals
 Machine learning is one of the core technologies behind today's AI. My goal is to become a specialist in educational and psychological statistics, building on machine learning and Bayesian statistics. To get there, I am studying the fundamentals, including data representation and feature engineering, model evaluation and improvement, and text data processing.
+
+
+## Textbook
+**[Introduction to Machine Learning with Python](https://www.oreilly.co.jp/books/9784873117980/)**
+by Andreas C. Müller and Sarah Guido (Japanese edition translated by Hideki Nakata, O'Reilly Japan)
+
+<img src="textbook_cover.jpeg" alt="Textbook cover" width="200">
 
 ## Progress
 | Chapter | Topic | Status |
@@ -56,12 +57,6 @@ __________________________________________
 
 ---
 
-## テキスト
-**[Pythonではじめる機械学習](https://www.oreilly.co.jp/books/9784873117980/)**
-Andreas C. Müller, Sarah Guido 著／中田秀基 訳（オライリー・ジャパン）
-
-<img src="textbook_cover.jpeg" alt="テキストの表紙" width="200">
-
 ## 概要
 機械学習は、データから知識を引き出す技術です。統計学・人工知能・計算機科学が重なる分野で、身近なWebサービスや機器の多くで使われています。
 
@@ -79,6 +74,12 @@ Andreas C. Müller, Sarah Guido 著／中田秀基 訳（オライリー・ジ�
 ## 学習目標
 機械学習は、現在のAI技術を支える基本技術の一つです。将来は機械学習やベイズ統計を土台にした教育心理統計の専門家を目指しています。そのために、データ表現と特徴量エンジニアリング、モデルの評価と改良、テキストデータの処理などの基礎を学びます。
 
+
+## テキスト
+**[Pythonではじめる機械学習](https://www.oreilly.co.jp/books/9784873117980/)**
+Andreas C. Müller, Sarah Guido 著／中田秀基 訳（オライリー・ジャパン）
+
+<img src="textbook_cover.jpeg" alt="テキストの表紙" width="200">
 
 
 ## 学習の進捗
