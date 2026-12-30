@@ -1,4 +1,4 @@
-<h1 align="center">Machine Learning with Python</h1>
+<h1 align="center">Study Log　Machine Learning with Python</h1>
 <p align="center">A record of learning machine learning from scratch, by a working adult majoring in information engineering</p>
 
 <p align="center">
@@ -44,7 +44,8 @@ Machine learning is one of the core technologies behind today's AI. My goal is t
 | 7 | Working with Text Data | Not started |
 | 8 | Wrapping Up | Not started |
 
-<h1 align="center">Machine Learning with Python</h1>
+__________________________________________
+<h1 align="center">勉強ログ　Pythonではじめる機械学習</h1>
 <p align="center">情報工学専攻の社会人学生が、1から学ぶ機械学習の記録</p>
 
 <p align="center">
