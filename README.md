@@ -12,9 +12,9 @@
 
 | Chapter | Topic | Status |
 | :---: | :--- | :---: |
-| 1.4 | [Required libraries and tools](cp1.4_Required%20libraries%20and%20tools.ipynb) | In progress |
-| 1.7 | [Read data](cp1.7.1_Read%20data.ipynb) | In progress |
-| 2 | Supervised Learning | Not started |
+| 1.4 | [Required libraries and tools](https://github.com/suhe331/Study-Log-Machine-Learning-with-Python/blob/main/cp1.4_Required%20libraries%20and%20tools.ipynb) | In progress |
+| 1.7 | [Read data](https://github.com/suhe331/Study-Log-Machine-Learning-with-Python/blob/main/cp1.7.1_Read%20data.ipynb) | In progress |
+| 2 |Supervised Learning | Not started |
 | 3 | Unsupervised Learning and Preprocessing | Not started |
 | 4 | Representing Data and Engineering Features | Not started |
 | 5 | Model Evaluation and Improvement | Not started |
@@ -51,8 +51,8 @@ by Andreas C. Müller and Sarah Guido (Japanese edition translated by Hideki Nak
 
 | Chapter | Topic | Status |
 | :---: | :--- | :---: |
-| 1.4 | [Required libraries and tools](cp1.4_Required%20libraries%20and%20tools.ipynb) | In progress |
-| 1.7 | [Read data](cp1.7.1_Read%20data.ipynb) | In progress |
+| 1.4 | [Required libraries and tools](https://github.com/suhe331/Study-Log-Machine-Learning-with-Python/blob/main/cp1.4_Required%20libraries%20and%20tools.ipynb) | In progress |
+| 1.7 | [Read data](https://github.com/suhe331/Study-Log-Machine-Learning-with-Python/blob/main/cp1.7.1_Read%20data.ipynb) | In progress |
 | 2 | Supervised Learning | Not started |
 | 3 | Unsupervised Learning and Preprocessing | Not started |
 | 4 | Representing Data and Engineering Features | Not started |
