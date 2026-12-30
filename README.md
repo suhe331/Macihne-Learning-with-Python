@@ -21,6 +21,7 @@
 | 6 | Algorithm Chains and Pipelines | Not started |
 | 7 | Working with Text Data | Not started |
 | 8 | Wrapping Up | Not started |
+
 ---
 
 ## Overview
