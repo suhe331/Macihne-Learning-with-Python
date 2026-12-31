@@ -14,6 +14,7 @@
 | :---: | :--- | :---: |
 | 1.4 | [Required libraries and tools](cp1.4_Required%20libraries%20and%20tools.html) | In progress |
 | 1.7 | [Read data](cp1.7.1_Read%20data.html) | In progress |
+| etc | [07_Decision_Tree](07_Decision_Tree.html)| 2026/12/31 |
 | 2 |Supervised Learning | Not started |
 | 3 | Unsupervised Learning and Preprocessing | Not started |
 | 4 | Representing Data and Engineering Features | Not started |
