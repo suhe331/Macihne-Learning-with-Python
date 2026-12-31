@@ -12,9 +12,10 @@
 
 | Chapter | Topic | Status |
 | :---: | :--- | :---: |
-| 1.4 | [Required libraries and tools](cp1.4_Required%20libraries%20and%20tools.html) | In progress |
-| 1.7 | [Read data](cp1.7.1_Read%20data.html) | In progress |
-| etc | [07_Decision_Tree](07_Decision_Tree.html)| 2026/12/31 |
+| 1.4 | [Required libraries and tools](cp1.4_Required%20libraries%20and%20tools.html) |2026/12/29 |
+| 1.7 | [Read data](cp1.7.1_Read%20data.html) | 2026/12/30 |
+|Extra| [07_Decision_Tree](07_Decision_Tree.html)| 2026/12/31 |
+|Extra| [07_Cross_Validation](07_Cross_Validation.html)| 2026/12/31 |
 | 2 |Supervised Learning | Not started |
 | 3 | Unsupervised Learning and Preprocessing | Not started |
 | 4 | Representing Data and Engineering Features | Not started |
@@ -49,21 +50,6 @@ by Andreas C. Müller and Sarah Guido (Japanese edition translated by Hideki Nak
 
 <img src="asset/textbook_cover.jpeg" alt="Textbook cover" width="200">
 
-## Progress
-
-| Chapter | Topic | Status |
-| :---: | :--- | :---: |
-| 1.4 | [Required libraries and tools](cp1.4_Required%20libraries%20and%20tools.html) | In progress |
-| 1.7 | [Read data](cp1.7.1_Read%20data.html) | In progress |
-| 2 | Supervised Learning | Not started |
-| 3 | Unsupervised Learning and Preprocessing | Not started |
-| 4 | Representing Data and Engineering Features | Not started |
-| 5 | Model Evaluation and Improvement | Not started |
-| 6 | Algorithm Chains and Pipelines | Not started |
-| 7 | Working with Text Data | Not started |
-| 8 | Wrapping Up | Not started |
-
-
 __________________________________________
 <h1 align="center">勉強ログ　Pythonではじめる機械学習</h1>
 <p align="center">情報工学専攻の社会人学生が、1から学ぶ機械学習の記録</p>
@@ -79,8 +65,10 @@ __________________________________________
 
 | 章 | テーマ | 状態 |
 | :---: | :--- | :---: |
-| 1.4 | [必要なライブラリとツール](cp1.4_Required%20libraries%20and%20tools.html) | 学習中 |
-| 1.7 | [データを読む](cp1.7.1_Read%20data.html) | 学習中 |
+| 1.4 | [必要なライブラリとツール](cp1.4_Required%20libraries%20and%20tools.html) | 2026/12/29 |
+| 1.7 | [データを読む](cp1.7.1_Read%20data.html) | 2026/12/30 |
+|Extra| [07_決定木](07_Decision_Tree.html)| 2026/12/31 |
+| Extra| [07_K分割交差検証法](07_Cross_Validation.html)| 2026/12/31 |
 | 2 | 教師あり学習 | 未着手 |
 | 3 | 教師なし学習と前処理 | 未着手 |
 | 4 | データの表現と特徴量エンジニアリング | 未着手 |
