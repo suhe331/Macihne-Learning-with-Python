@@ -16,7 +16,7 @@
 | 1.7 | [Read data](cp1.7.1_Read%20data.html) | 2026/12/30 |
 |Extra| [07_Decision_Tree](07_Decision_Tree.html)| 2026/12/31 |
 |Extra| [07_Cross_Validation](07_Cross_Validation.html)| 2026/12/31 |
-| 1.7.3 | [Observe the data](cp1.7.2_Observe the data.html)|2027/1/1 |
+| 1.7.3 | [Observe the data](cp1.7.2_Observe%20the%20data.html) | 2027/1/1 |
 | 2 |Supervised Learning | Not started |
 | 3 | Unsupervised Learning and Preprocessing | Not started |
 | 4 | Representing Data and Engineering Features | Not started |
@@ -69,7 +69,7 @@ __________________________________________
 | 1.7 | [データを読む](cp1.7.1_Read%20data.html) | 2026/12/30 |
 |Extra| [07_決定木](07_Decision_Tree.html)| 2026/12/31 |
 | Extra| [07_K分割交差検証法](07_Cross_Validation.html)| 2026/12/31 |
-| 1.7.3 | [データを観察する](cp1.7.2_Observe the data.html)|2027/1/1 |
+| 1.7.3 | [データを観察する](cp1.7.2_Observe%20the%20data.html) | 2027/1/1 |
 | 2 | 教師あり学習 | 未着手 |
 | 3 | 教師なし学習と前処理 | 未着手 |
 | 4 | データの表現と特徴量エンジニアリング | 未着手 |
