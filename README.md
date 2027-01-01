@@ -16,13 +16,13 @@
 | 1.7 | [Read data](cp1.7.1_Read%20data.html) | 2026/12/30 |
 |Extra| [07_Decision_Tree](07_Decision_Tree.html)| 2026/12/31 |
 |Extra| [07_Cross_Validation](07_Cross_Validation.html)| 2026/12/31 |
+| 1.7.3 | [Observe the data](cp1.7.2_Observe the data.html)|2027/1/1 |
 | 2 |Supervised Learning | Not started |
 | 3 | Unsupervised Learning and Preprocessing | Not started |
 | 4 | Representing Data and Engineering Features | Not started |
 | 5 | Model Evaluation and Improvement | Not started |
 | 6 | Algorithm Chains and Pipelines | Not started |
 | 7 | Working with Text Data | Not started |
-| 8 | Wrapping Up | Not started |
 
 ---
 
@@ -69,13 +69,13 @@ __________________________________________
 | 1.7 | [データを読む](cp1.7.1_Read%20data.html) | 2026/12/30 |
 |Extra| [07_決定木](07_Decision_Tree.html)| 2026/12/31 |
 | Extra| [07_K分割交差検証法](07_Cross_Validation.html)| 2026/12/31 |
+| 1.7.3 | [データを観察する](cp1.7.2_Observe the data.html)|2027/1/1 |
 | 2 | 教師あり学習 | 未着手 |
 | 3 | 教師なし学習と前処理 | 未着手 |
 | 4 | データの表現と特徴量エンジニアリング | 未着手 |
 | 5 | モデルの評価と改良 | 未着手 |
 | 6 | アルゴリズムチェーンとパイプライン | 未着手 |
 | 7 | テキストデータの処理 | 未着手 |
-| 8 | おわりに | 未着手 |
 
 ---
 
@@ -102,18 +102,3 @@ __________________________________________
 Andreas C. Müller, Sarah Guido 著／中田秀基 訳（オライリー・ジャパン）
 
 <img src="asset/textbook_cover.jpeg" alt="テキストの表紙" width="200">
-
-
-## 学習の進捗
-
-| 章 | テーマ | 状態 |
-| :---: | :--- | :---: |
-| 1.4 | [必要なライブラリとツール](cp1.4_Required%20libraries%20and%20tools.html) | 学習中 |
-| 1.7 | [データを読む](cp1.7.1_Read%20data.html) | 学習中 |
-| 2 | 教師あり学習 | 未着手 |
-| 3 | 教師なし学習と前処理 | 未着手 |
-| 4 | データの表現と特徴量エンジニアリング | 未着手 |
-| 5 | モデルの評価と改良 | 未着手 |
-| 6 | アルゴリズムチェーンとパイプライン | 未着手 |
-| 7 | テキストデータの処理 | 未着手 |
-| 8 | おわりに | 未着手 |
